@@ -100085,7 +100085,7 @@ q.R$=0
 r.ai()},
 E(a){var s,r,q=this,p=null,o=q.a,n=o.c,m=o.d
 o=o.e
-s=o===B.BP?"Tolph Console \xb7 DEV":"Tolph Console"
+s=o===B.BP?"Tolph Shop Console \xb7 DEV":"Tolph Shop Console"
 r=A.aSM()
 return new A.AS(n,m,o,A.w5(B.cc,A.jM(!1,!1,new A.re(p,p,p,q.gWH(),s,r,!1,p),p,p,p,p,!0,p,p,p,new A.asP(q),p,!0),p,new A.asQ(q),p,new A.asR(q),p),p)}}
 A.asO.prototype={
