@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <base href="/">
+
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://mttbjdjtphyfdhqtfngs.supabase.co wss://mttbjdjtphyfdhqtfngs.supabase.co; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <!--
+    Pas de Content-Security-Policy ici : `flutter run` (débogage) charge
+    CanvasKit depuis le CDN et exécute un script en ligne. La CSP stricte est
+    ajoutée au build par tool/build_web.sh (dev ou prod), limitée au domaine
+    Supabase du serveur visé (docs/console.md).
+  -->
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Console d'administration Tolph Shop">
+
+  <link rel="icon" type="image/png" href="favicon.png"/>
+  <title>Tolph Console</title>
+</head>
+<body>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
